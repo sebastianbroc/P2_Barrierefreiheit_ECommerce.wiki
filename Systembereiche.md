@@ -4,8 +4,7 @@ Diese Seite dient als Einstieg für neue Nutzer, welche noch kein Konto im Syste
 <br clear="right"/>
 
 ## Übersicht
-<img  align="right" width="400" alt="Bildschirmfoto 2023-10-13 um 17 58 59" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/0b973de8-8695-4fc0-be3a-486ff0b4623b">
-<img align="right" width="400" alt="Bildschirmfoto 2023-10-13 um 17 59 17" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/f049aec2-718a-43c3-8ebd-f94d7c4f3f33">
+<img align="right" width="500" alt="Bildschirmfoto 2023-10-13 um 17 59 17" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/f049aec2-718a-43c3-8ebd-f94d7c4f3f33">
 Die Übersichtsseite dient als zentrale Stelle, um auf die Funktionen des Systems zuzugreifen. Bereits hier greift Logik zum Überprüfen des Login- und Expertenstatus, um die verfügbaren Optionen einzugrenzen. So sollte ein Nutzer ohne Expertenstatus beispielsweise keinen Zugriff auf den Editor erhalten, da er nicht das Recht haben sollte, Guidelines zu verfassen.
 <br clear="right"/>
 
@@ -15,8 +14,7 @@ Hier können alle Guidelines des Systems inklusive eines kurzen Teasertextes sow
 <br clear="right"/>
 
 ## Guideline
-<img align="right" width="400" alt="Bildschirmfoto 2023-10-13 um 18 12 35" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/d0ac397b-9a1a-427b-a25d-49676774c297">
-<img align="right" width="400" alt="Bildschirmfoto 2023-10-13 um 18 07 27" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/8465f2fd-0d66-42e2-bce8-6a9c51c3a83e">
+<img align="right" width="500" alt="Bildschirmfoto 2023-10-13 um 18 07 27" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/8465f2fd-0d66-42e2-bce8-6a9c51c3a83e">
 Eine Guideline enthält neben dem Text an sich, welcher durch das Rich-Text Format verschiedenste Formatierungen und Inhalte umfassen kann, Annotationen, welche durch Nutzer verfasst wurden. Diese beziehen sich auf Textstellen, welche in der Folge gelb hinterlegt sind und durch einen Klick die Annotation anzeigen können. 
 
 Zudem können Guidelines Codeblöcke enthalten, auf welche automatisch nach einem barrierefreien Farbschema Syntax-Highlighting angewendet wird.
@@ -25,4 +23,12 @@ Am Ende einer Guideline steht ein Quellenverzeichnis, falls der Autor der Guidel
 
 ## Editor
 <img align="right" width="500" alt="Bildschirmfoto 2023-10-13 um 18 14 38" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/593cd59a-1b54-4658-b611-ff44aae677bf">
-Durch Klick auf den Editor wird dem Nutzer zunächst eine modifizierte Liste der Guideline-Übersicht angezeigt, welche nur die Guidelines des zurzeit eingeloggten Nutzers beinhaltet. Durch Klick auf den Button "Neue Guideline verfassen" öffnet sich dann schließlich der Live-Text-Editor, anhand welchem Titel, Rich-Text Inhalt und Quellenverzeichnis der neu zu verfassenden Guideline spezifiziert werden können.
+Durch Klick auf den Editor wird dem Nutzer zunächst eine modifizierte Liste der Guideline-Übersicht angezeigt, welche nur die Guidelines des zurzeit eingeloggten Nutzers beinhaltet. Durch Klick auf den Button "Neue Guideline verfassen" öffnet sich dann schließlich der Live-Tex
+t-Editor, anhand welchem Titel, Rich-Text Inhalt und Quellenverzeichnis der neu zu verfassenden Guideline spezifiziert werden können.
+<br clear="right"/>
+
+## Nutzerprofile
+<img align="right" width="500" alt="Bildschirmfoto 2023-10-13 um 18 18 38" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/7e5c201d-7b7c-486a-801c-6ae17e57ded5">
+In der Nutzerprofil-Ansicht können detailliertere Informationen über ein Mitglied der Plattform angezeigt werden. Diese umfassen neben dem Namen und Profilbild auch den Expertenstatus, das Eintrittsdatum, sowie einen Erklärungstext, was die Person zum Experten macht und eine Historie der letzten Beiträge im System, aufgeschlüsselt nach Datum.
+<br><br>
+Diese Ansicht dient zeitgleich als Editor, sodass Nutzer beim Aufruf ihres eigenen Profils Name, Profilbild, Kurzbio und Expertenqualifikation modifizieren können.
