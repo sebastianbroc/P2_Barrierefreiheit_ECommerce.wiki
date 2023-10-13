@@ -1,3 +1,8 @@
+## Code-Blöcke
+<img align="right" width="400" alt="Bildschirmfoto 2023-10-13 um 18 48 23" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/04f38cab-70bb-44ed-ac3e-10ad405a15b7">
+Code-Blöcke können Code-Beispiele beliebiger Sprache enthalten und werden automatisch anhand des npm-Moduls highlight.js nach Syntax eingefärbt. Dabei wird das "a11y-dark"-Theme genutzt, welches speziell auf Barrierefreiheit ausgelegt ist.
+<br clear="right"/>
+
 ## Annotationen
 <img align="right" width="400" alt="Bildschirmfoto 2023-10-13 um 18 24 40" src="https://github.com/sebastianbroc/P2_Barrierefreiheit_ECommerce/assets/63352229/fa44eb7d-051d-41bb-b231-f47040fd2ba9">
 Annotationen sind Kommentare durch Nutzer des Systems, welche stets an eine Textstelle geknüpft sind. Sie sind durch gelb markierten Text gekennzeichnet, welcher den Textabschnitt beschreibt, auf welchen sich die Annotation bezieht. Durch einen Klick auf diese gelben Textstellen wird die zugehörige Annotation geladen und angezeigt. Hier erhalten Nutzer außerdem die Möglichkeit, nach Up-/Downvote-Prinzip abzustimmen, ob sie der Annotation zustimmen oder nicht. Aus den Votes der Nutzer wird eine Punktzahl generiert, welche auf der Annotation angezeigt wird.
